@@ -13,6 +13,8 @@
   <a href="mailto:kavishanthn16@gmail.com">Email</a>
 </p>
 
+<p align="center"><sub>Backend engineering · Microservices · Distributed systems · Full-stack development</sub></p>
+
 ## About
 
 I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the **University of Moratuwa**, and a **Software Engineering Intern** interested in backend engineering and full-stack development. My current work centres on **Java 21, Spring Boot 3, RESTful APIs, microservices, distributed systems, event-driven architecture, PostgreSQL, Docker, and AWS**.
@@ -26,14 +28,17 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 
 ## Technology Stack
 
-### Languages
+<h3 align="center">Languages</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=java,ts,js,dart,c&perline=6" alt="Java, TypeScript, JavaScript, Dart, and C" />
 <br />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
 
-### Backend · Architecture · Messaging
+<h3 align="center">Backend · Architecture · Messaging</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=spring,dotnet&perline=6" alt="Spring Boot and .NET" />
 <br />
 <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA" />
@@ -42,9 +47,11 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
 <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC" />
+</p>
 
-### Frontend · Databases · Mobile
+<h3 align="center">Frontend · Databases · Mobile</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&perline=6" alt="React, Next.js, Tailwind CSS, and Flutter" />
 <br />
 <img src="https://img.shields.io/badge/JavaFX-5382A1?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX" />
@@ -57,9 +64,11 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 <img src="https://img.shields.io/badge/Riverpod-5B4FE9?style=flat-square" alt="Riverpod" />
 <img src="https://img.shields.io/badge/Dio-0175C2?style=flat-square" alt="Dio" />
 <img src="https://img.shields.io/badge/GoRouter-0175C2?style=flat-square" alt="GoRouter" />
+</p>
 
-### Cloud · DevOps · Testing
+<h3 align="center">Cloud · DevOps · Testing</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,maven,git&perline=6" alt="AWS, Docker, Nginx, GitHub Actions, Maven, and Git" />
 <br />
 <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
@@ -67,47 +76,49 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 <img src="https://img.shields.io/badge/JaCoCo-Code_Coverage-orange?style=flat-square" alt="JaCoCo" />
 <img src="https://img.shields.io/badge/AWS_Elastic_Beanstalk-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Elastic Beanstalk" />
 <img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=black" alt="Amazon EC2" />
+</p>
 
-**Engineering practices:** JWT · OAuth 2.0 · Role-Based Access Control · Java NIO · Multithreading · Concurrency · TLS/TCP · Idempotent Event Processing · Client-Server Architecture · Figma · UML · ER Diagramming · Data Modelling
+<p align="center"><strong>Engineering practices:</strong> JWT · OAuth 2.0 · Role-Based Access Control · Java NIO · Multithreading · Concurrency · TLS/TCP · Idempotent Event Processing · Client-Server Architecture · Figma · UML · ER Diagramming · Data Modelling</p>
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>SwiftDrop</h3>
-      <p>Parcel delivery and courier management system built as a four-service microservices platform by a 10-member team.</p>
-      <p><strong>Contribution:</strong> Developed courier profile and failed-delivery services, secured REST APIs, idempotent Kafka consumption, and a React + TypeScript courier interface.</p>
-      <p><strong>Stack:</strong> Java 21 · Spring Boot 3 · Kafka · Docker Compose · Nginx · React · TypeScript</p>
-      <a href="https://github.com/Nirukshith/swiftdrop">View repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Waypoint</h3>
-      <p>Order Management Service and Store Manager Portal.</p>
-      <p><strong>Contribution:</strong> Developed the order service, REST APIs, RBAC, server-side order cutoff validation, RabbitMQ and gRPC integrations, and the React + TypeScript portal.</p>
-      <p><strong>Stack:</strong> Java 21 · Spring Boot 3 · JPA · PostgreSQL · RabbitMQ · gRPC · React</p>
-      <a href="https://github.com/pirathee587/Farm2Route_Waypoint">Repository →</a> · <a href="https://www.youtube.com/watch?v=wWSfC97s5ro">Demo →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>FleetPro</h3>
-      <p>Vehicle fleet management system with role-aware driver and staff workflows.</p>
-      <p><strong>Contribution:</strong> Developed Spring Boot driver and staff APIs, designed the UML ER data model, implemented RBAC, and built the responsive dark-mode interface.</p>
-      <p><strong>Stack:</strong> Spring Boot · Next.js · Tailwind CSS · AWS Elastic Beanstalk</p>
-      <a href="https://github.com/Kiruthiyan/VFMS">Repository →</a> · <a href="https://vfms-blond.vercel.app/auth/login">Live demo →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>NetConnect</h3>
-      <p>LAN communication system developed as part of a five-member team.</p>
-      <p><strong>Contribution:</strong> Built the shared JavaFX client-server foundation, JSON control protocol, TLS/TCP bootstrap, concurrent session management, and JUnit 5 concurrency tests.</p>
-      <p><strong>Stack:</strong> Java 21 · JavaFX · Maven · TLS/TCP · Concurrency · JUnit 5</p>
-      <a href="https://github.com/kavishanthn16-svg/netconnect">View repository →</a>
-    </td>
-  </tr>
-</table>
+<h3 align="center">SwiftDrop</h3>
+<p align="center"><a href="https://github.com/Nirukshith/swiftdrop">View repository →</a></p>
 
-### AgriConnect · In Progress
+<p>Parcel delivery and courier management system built as a four-service microservices platform by a 10-member team.</p>
+<p><strong>Contribution:</strong> Developed courier profile and failed-delivery services, secured REST APIs, idempotent Kafka consumption, and a React + TypeScript courier interface.</p>
+<p align="center"><strong>Stack:</strong> Java 21 · Spring Boot 3 · Kafka · Docker Compose · Nginx · React · TypeScript</p>
+
+---
+
+<h3 align="center">Waypoint</h3>
+<p align="center"><a href="https://github.com/pirathee587/Farm2Route_Waypoint">Repository →</a> · <a href="https://www.youtube.com/watch?v=wWSfC97s5ro">Demo →</a></p>
+
+<p>Order Management Service and Store Manager Portal.</p>
+<p><strong>Contribution:</strong> Developed the order service, REST APIs, RBAC, server-side order cutoff validation, RabbitMQ and gRPC integrations, and the React + TypeScript portal.</p>
+<p align="center"><strong>Stack:</strong> Java 21 · Spring Boot 3 · JPA · PostgreSQL · RabbitMQ · gRPC · React</p>
+
+---
+
+<h3 align="center">FleetPro</h3>
+<p align="center"><a href="https://github.com/Kiruthiyan/VFMS">Repository →</a> · <a href="https://vfms-blond.vercel.app/auth/login">Live demo →</a></p>
+
+<p>Vehicle fleet management system with role-aware driver and staff workflows.</p>
+<p><strong>Contribution:</strong> Developed Spring Boot driver and staff APIs, designed the UML ER data model, implemented RBAC, and built the responsive dark-mode interface.</p>
+<p align="center"><strong>Stack:</strong> Spring Boot · Next.js · Tailwind CSS · AWS Elastic Beanstalk</p>
+
+---
+
+<h3 align="center">NetConnect</h3>
+<p align="center"><a href="https://github.com/kavishanthn16-svg/netconnect">View repository →</a></p>
+
+<p>LAN communication system developed as part of a five-member team.</p>
+<p><strong>Contribution:</strong> Built the shared JavaFX client-server foundation, JSON control protocol, TLS/TCP bootstrap, concurrent session management, and JUnit 5 concurrency tests.</p>
+<p align="center"><strong>Stack:</strong> Java 21 · JavaFX · Maven · TLS/TCP · Concurrency · JUnit 5</p>
+
+<h3 align="center">AgriConnect · In Progress</h3>
+
+<p align="center"><a href="https://github.com/pirathee587/Farm2Route">View repository →</a></p>
 
 Agency, fleet, and smart assignment platform under active development.
 
@@ -115,7 +126,7 @@ Agency, fleet, and smart assignment platform under active development.
 - Building a Flutter Agency Portal with Riverpod, Dio, and GoRouter.
 - Developing assignment validation around availability, licence, capacity, KYC, and concurrency.
 
-<a href="https://github.com/pirathee587/Farm2Route">View repository →</a>
+<p align="center"><strong>Stack:</strong> Java 21 · Spring Boot · PostgreSQL · RabbitMQ · Flutter · Riverpod · Dio · GoRouter</p>
 
 <details>
   <summary><strong>More implementation detail</strong></summary>
@@ -125,9 +136,11 @@ Agency, fleet, and smart assignment platform under active development.
 
 ## Education
 
-**University of Moratuwa**  
-BSc (Hons) in Information Technology · 2024–2028 (Expected)  
-GPA: **3.34 / 4.00**
+<div align="center">
+  <strong>University of Moratuwa</strong><br />
+  BSc (Hons) in Information Technology · 2024–2028 (Expected)<br />
+  GPA: <strong>3.34 / 4.00</strong>
+</div>
 
 ## Certifications
 
@@ -151,7 +164,7 @@ GPA: **3.34 / 4.00**
 
 ## Connect
 
-<p>
+<p align="center">
   <a href="https://github.com/kavishanthn16-svg"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
   <a href="https://www.linkedin.com/in/kavishanth-navaratnarajah-50780a30b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
   <a href="https://portfolio-eight-zeta-sz0b61ikm6.vercel.app"><img src="https://img.shields.io/badge/Portfolio-5B21B6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
