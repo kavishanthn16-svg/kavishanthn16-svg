@@ -15,18 +15,22 @@
 
 <p align="center"><sub>Backend engineering · Microservices · Distributed systems · Full-stack development</sub></p>
 
-## About
+<h2 align="center">About</h2>
 
-I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the **University of Moratuwa**, and a **Software Engineering Intern** interested in backend engineering and full-stack development. My current work centres on **Java 21, Spring Boot 3, RESTful APIs, microservices, distributed systems, event-driven architecture, PostgreSQL, Docker, and AWS**.
+<p align="center">I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the **University of Moratuwa**, and a **Software Engineering Intern** interested in backend engineering and full-stack development. My current work centres on **Java 21, Spring Boot 3, RESTful APIs, microservices, distributed systems, event-driven architecture, PostgreSQL, Docker, and AWS**.</p>
 
-## Currently Building
+<h2 align="center">Currently Building</h2>
+
+<div align="center">
 
 - Backend services that are reliable, testable, and straightforward to operate.
 - Microservices and distributed systems connected through event-driven communication.
 - Full-stack applications with React, TypeScript, Next.js, and Flutter interfaces.
 - **AgriConnect** — an in-progress agency, fleet, and smart assignment platform with workflow and concurrency validation.
 
-## Technology Stack
+</div>
+
+<h2 align="center">Technology Stack</h2>
 
 <h3 align="center">Languages</h3>
 
@@ -80,13 +84,13 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 
 <p align="center"><strong>Engineering practices:</strong> JWT · OAuth 2.0 · Role-Based Access Control · Java NIO · Multithreading · Concurrency · TLS/TCP · Idempotent Event Processing · Client-Server Architecture · Figma · UML · ER Diagramming · Data Modelling</p>
 
-## Featured Projects
+<h2 align="center">Featured Projects</h2>
 
 <h3 align="center">SwiftDrop</h3>
 <p align="center"><a href="https://github.com/Nirukshith/swiftdrop">View repository →</a></p>
 
-<p>Parcel delivery and courier management system built as a four-service microservices platform by a 10-member team.</p>
-<p><strong>Contribution:</strong> Developed courier profile and failed-delivery services, secured REST APIs, idempotent Kafka consumption, and a React + TypeScript courier interface.</p>
+<p align="center">Parcel delivery and courier management system built as a four-service microservices platform by a 10-member team.</p>
+<p align="center"><strong>Contribution:</strong> Developed courier profile and failed-delivery services, secured REST APIs, idempotent Kafka consumption, and a React + TypeScript courier interface.</p>
 <p align="center"><strong>Stack:</strong> Java 21 · Spring Boot 3 · Kafka · Docker Compose · Nginx · React · TypeScript</p>
 
 ---
@@ -94,8 +98,8 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 <h3 align="center">Waypoint</h3>
 <p align="center"><a href="https://github.com/pirathee587/Farm2Route_Waypoint">Repository →</a> · <a href="https://www.youtube.com/watch?v=wWSfC97s5ro">Demo →</a></p>
 
-<p>Order Management Service and Store Manager Portal.</p>
-<p><strong>Contribution:</strong> Developed the order service, REST APIs, RBAC, server-side order cutoff validation, RabbitMQ and gRPC integrations, and the React + TypeScript portal.</p>
+<p align="center">Order Management Service and Store Manager Portal.</p>
+<p align="center"><strong>Contribution:</strong> Developed the order service, REST APIs, RBAC, server-side order cutoff validation, RabbitMQ and gRPC integrations, and the React + TypeScript portal.</p>
 <p align="center"><strong>Stack:</strong> Java 21 · Spring Boot 3 · JPA · PostgreSQL · RabbitMQ · gRPC · React</p>
 
 ---
@@ -103,8 +107,8 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 <h3 align="center">FleetPro</h3>
 <p align="center"><a href="https://github.com/Kiruthiyan/VFMS">Repository →</a> · <a href="https://vfms-blond.vercel.app/auth/login">Live demo →</a></p>
 
-<p>Vehicle fleet management system with role-aware driver and staff workflows.</p>
-<p><strong>Contribution:</strong> Developed Spring Boot driver and staff APIs, designed the UML ER data model, implemented RBAC, and built the responsive dark-mode interface.</p>
+<p align="center">Vehicle fleet management system with role-aware driver and staff workflows.</p>
+<p align="center"><strong>Contribution:</strong> Developed Spring Boot driver and staff APIs, designed the UML ER data model, implemented RBAC, and built the responsive dark-mode interface.</p>
 <p align="center"><strong>Stack:</strong> Spring Boot · Next.js · Tailwind CSS · AWS Elastic Beanstalk</p>
 
 ---
@@ -112,19 +116,25 @@ I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the
 <h3 align="center">NetConnect</h3>
 <p align="center"><a href="https://github.com/kavishanthn16-svg/netconnect">View repository →</a></p>
 
-<p>LAN communication system developed as part of a five-member team.</p>
-<p><strong>Contribution:</strong> Built the shared JavaFX client-server foundation, JSON control protocol, TLS/TCP bootstrap, concurrent session management, and JUnit 5 concurrency tests.</p>
+<p align="center">LAN communication system developed as part of a five-member team.</p>
+<p align="center"><strong>Contribution:</strong> Built the shared JavaFX client-server foundation, JSON control protocol, TLS/TCP bootstrap, concurrent session management, and JUnit 5 concurrency tests.</p>
 <p align="center"><strong>Stack:</strong> Java 21 · JavaFX · Maven · TLS/TCP · Concurrency · JUnit 5</p>
+
+---
 
 <h3 align="center">AgriConnect · In Progress</h3>
 
 <p align="center"><a href="https://github.com/pirathee587/Farm2Route">View repository →</a></p>
 
-Agency, fleet, and smart assignment platform under active development.
+<p align="center">Agency, fleet, and smart assignment platform under active development.</p>
+
+<div align="center">
 
 - Developing Java 21, Spring Boot, PostgreSQL, and RabbitMQ backend APIs.
 - Building a Flutter Agency Portal with Riverpod, Dio, and GoRouter.
 - Developing assignment validation around availability, licence, capacity, KYC, and concurrency.
+
+</div>
 
 <p align="center"><strong>Stack:</strong> Java 21 · Spring Boot · PostgreSQL · RabbitMQ · Flutter · Riverpod · Dio · GoRouter</p>
 
@@ -132,9 +142,10 @@ Agency, fleet, and smart assignment platform under active development.
   <summary><strong>More implementation detail</strong></summary>
 
   The project descriptions above focus on my contributions and the supplied CV information. AgriConnect is intentionally labelled **In Progress**; its described assignment capabilities are not presented as completed features.
+
 </details>
 
-## Education
+<h2 align="center">Education</h2>
 
 <div align="center">
   <strong>University of Moratuwa</strong><br />
@@ -142,7 +153,7 @@ Agency, fleet, and smart assignment platform under active development.
   GPA: <strong>3.34 / 4.00</strong>
 </div>
 
-## Certifications
+<h2 align="center">Certifications</h2>
 
 <details>
   <summary><strong>View certifications</strong></summary>
@@ -154,15 +165,20 @@ Agency, fleet, and smart assignment platform under active development.
   - [Programming in Python Series — UoM Open Learning](https://drive.google.com/file/d/1Mu9_B7Q5nlZrlD8XeoCmv_tbvguMcqXN/view?usp=sharing)
   - [C (Programming Language)](https://drive.google.com/file/d/1sOWLlroj0YN4Bg1A7Jkb3IyDiVOiX2VL/view?usp=sharing)
   - [CSS — HackerRank](https://drive.google.com/file/d/18G0RKJSwALusvvq0LGurf_mUq0n_hM_3/view?usp=sharing)
+
 </details>
 
-## Activities & Languages
+<h2 align="center">Activities & Languages</h2>
+
+<div align="center">
 
 **Activities:** B2B Team Member, AIESEC Colombo South (2025) · Photography Pillar Member, MoraSpirit Organization (2024–2025) · Member, Students' Union, University of Moratuwa (2024) · Microcontroller-Based Project Development, first-year hardware/IoT project (2025)
 
 **Languages:** Tamil (Native) · English (Fluent) · Sinhala (Fluent)
 
-## Connect
+</div>
+
+<h2 align="center">Connect</h2>
 
 <p align="center">
   <a href="https://github.com/kavishanthn16-svg"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
