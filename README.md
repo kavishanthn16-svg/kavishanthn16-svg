@@ -15,128 +15,126 @@
 
 <p align="center"><sub>Backend engineering · Microservices · Distributed systems · Full-stack development</sub></p>
 
-<h2 align="center">About</h2>
+## About
 
-<p align="center">I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the **University of Moratuwa**, and a **Software Engineering Intern** interested in backend engineering and full-stack development. My current work centres on **Java 21, Spring Boot 3, RESTful APIs, microservices, distributed systems, event-driven architecture, PostgreSQL, Docker, and AWS**.</p>
+I’m a third-year **BSc (Hons) in Information Technology** undergraduate at the **University of Moratuwa**, and a **Software Engineering Intern** interested in backend engineering and full-stack development. My current work centres on Java 21, Spring Boot 3, RESTful APIs, microservices, distributed systems, event-driven architecture, PostgreSQL, Docker, and AWS.
 
-<h2 align="center">Currently Building</h2>
-
-<div align="center">
+## Currently Building
 
 - Backend services that are reliable, testable, and straightforward to operate.
 - Microservices and distributed systems connected through event-driven communication.
 - Full-stack applications with React, TypeScript, Next.js, and Flutter interfaces.
 - **AgriConnect** — an in-progress agency, fleet, and smart assignment platform with workflow and concurrency validation.
 
-</div>
+## Technology Stack
 
-<h2 align="center">Technology Stack</h2>
+### Programming Languages
 
-<h3 align="center">Languages</h3>
+<p><img src="https://skillicons.dev/icons?i=java,ts,js,dart,c&perline=5" alt="Java, TypeScript, JavaScript, Dart, and C" /></p>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,ts,js,dart,c&perline=6" alt="Java, TypeScript, JavaScript, Dart, and C" />
-<br />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
+Java · TypeScript · JavaScript · Dart · C · SQL
 
-<h3 align="center">Backend · Architecture · Messaging</h3>
+### Backend & Frameworks
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=spring,dotnet&perline=6" alt="Spring Boot and .NET" />
-<br />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA" />
-<img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Microservices-334155?style=flat-square" alt="Microservices" />
-<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-<img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=spring,dotnet&perline=2" alt="Spring Boot and .NET" /></p>
 
-<h3 align="center">Frontend · Databases · Mobile</h3>
+Spring Boot · Spring Data JPA · REST APIs · .NET
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&perline=6" alt="React, Next.js, Tailwind CSS, and Flutter" />
-<br />
-<img src="https://img.shields.io/badge/JavaFX-5382A1?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-<br />
-<img src="https://img.shields.io/badge/Riverpod-5B4FE9?style=flat-square" alt="Riverpod" />
-<img src="https://img.shields.io/badge/Dio-0175C2?style=flat-square" alt="Dio" />
-<img src="https://img.shields.io/badge/GoRouter-0175C2?style=flat-square" alt="GoRouter" />
-</p>
+### Architecture & Messaging
 
-<h3 align="center">Cloud · DevOps · Testing</h3>
+Apache Kafka · RabbitMQ · gRPC · Microservices
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,maven,git&perline=6" alt="AWS, Docker, Nginx, GitHub Actions, Maven, and Git" />
-<br />
-<img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
-<img src="https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Testcontainers" />
-<img src="https://img.shields.io/badge/JaCoCo-Code_Coverage-orange?style=flat-square" alt="JaCoCo" />
-<img src="https://img.shields.io/badge/AWS_Elastic_Beanstalk-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Elastic Beanstalk" />
-<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=black" alt="Amazon EC2" />
-</p>
+### Frontend Development
 
-<p align="center"><strong>Engineering practices:</strong> JWT · OAuth 2.0 · Role-Based Access Control · Java NIO · Multithreading · Concurrency · TLS/TCP · Idempotent Event Processing · Client-Server Architecture · Figma · UML · ER Diagramming · Data Modelling</p>
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=3" alt="React, Next.js, and Tailwind CSS" /></p>
 
-<h2 align="center">Featured Projects</h2>
+React · Next.js · Tailwind CSS · HTML5 · CSS3 · JavaFX
 
-<h3 align="center">SwiftDrop</h3>
-<p align="center"><a href="https://github.com/Nirukshith/swiftdrop">View repository →</a></p>
+### Mobile Development
 
-<p align="center">Parcel delivery and courier management system built as a four-service microservices platform by a 10-member team.</p>
-<p align="center"><strong>Contribution:</strong> Developed courier profile and failed-delivery services, secured REST APIs, idempotent Kafka consumption, and a React + TypeScript courier interface.</p>
-<p align="center"><strong>Stack:</strong> Java 21 · Spring Boot 3 · Kafka · Docker Compose · Nginx · React · TypeScript</p>
+Flutter · Riverpod · Dio · GoRouter
+
+### Databases
+
+<p><img src="https://skillicons.dev/icons?i=postgres,mysql&perline=2" alt="PostgreSQL and MySQL" /></p>
+
+PostgreSQL · MySQL · Microsoft SQL Server
+
+### Cloud & DevOps
+
+<p><img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions&perline=4" alt="AWS, Docker, Nginx, and GitHub Actions" /></p>
+
+AWS · AWS Elastic Beanstalk · Amazon EC2 · Docker · Nginx · GitHub Actions
+
+### Testing & Development Tools
+
+JUnit 5 · Testcontainers · JaCoCo · Maven · Git
+
+### Engineering Practices
+
+JWT · OAuth 2.0 · Role-Based Access Control · Java NIO · Multithreading · Concurrency · TLS/TCP · Idempotent Event Processing · Client-Server Architecture · Figma · UML · ER Diagramming · Data Modelling
+
+## Featured Projects
+
+### SwiftDrop | [Repository](https://github.com/Nirukshith/swiftdrop)
+
+Parcel delivery and courier management system built as a four-service microservices platform by a 10-member team.
+
+**Key contributions**
+
+- Developed courier profile and failed-delivery services, secured REST APIs, idempotent Kafka consumption, and a React + TypeScript courier interface.
+
+**Technology stack:** Java 21 · Spring Boot 3 · Kafka · Docker Compose · Nginx · React · TypeScript
 
 ---
 
-<h3 align="center">Waypoint</h3>
-<p align="center"><a href="https://github.com/pirathee587/Farm2Route_Waypoint">Repository →</a> · <a href="https://www.youtube.com/watch?v=wWSfC97s5ro">Demo →</a></p>
+### Waypoint | [Repository](https://github.com/pirathee587/Farm2Route_Waypoint) · [Demo](https://www.youtube.com/watch?v=wWSfC97s5ro)
 
-<p align="center">Order Management Service and Store Manager Portal.</p>
-<p align="center"><strong>Contribution:</strong> Developed the order service, REST APIs, RBAC, server-side order cutoff validation, RabbitMQ and gRPC integrations, and the React + TypeScript portal.</p>
-<p align="center"><strong>Stack:</strong> Java 21 · Spring Boot 3 · JPA · PostgreSQL · RabbitMQ · gRPC · React</p>
+Order Management Service and Store Manager Portal.
 
----
+**Key contributions**
 
-<h3 align="center">FleetPro</h3>
-<p align="center"><a href="https://github.com/Kiruthiyan/VFMS">Repository →</a> · <a href="https://vfms-blond.vercel.app/auth/login">Live demo →</a></p>
+- Developed the order service, REST APIs, RBAC, server-side order cutoff validation, RabbitMQ and gRPC integrations, and the React + TypeScript portal.
 
-<p align="center">Vehicle fleet management system with role-aware driver and staff workflows.</p>
-<p align="center"><strong>Contribution:</strong> Developed Spring Boot driver and staff APIs, designed the UML ER data model, implemented RBAC, and built the responsive dark-mode interface.</p>
-<p align="center"><strong>Stack:</strong> Spring Boot · Next.js · Tailwind CSS · AWS Elastic Beanstalk</p>
+**Technology stack:** Java 21 · Spring Boot 3 · JPA · PostgreSQL · RabbitMQ · gRPC · React
 
 ---
 
-<h3 align="center">NetConnect</h3>
-<p align="center"><a href="https://github.com/kavishanthn16-svg/netconnect">View repository →</a></p>
+### FleetPro | [Repository](https://github.com/Kiruthiyan/VFMS) · [Live demo](https://vfms-blond.vercel.app/auth/login)
 
-<p align="center">LAN communication system developed as part of a five-member team.</p>
-<p align="center"><strong>Contribution:</strong> Built the shared JavaFX client-server foundation, JSON control protocol, TLS/TCP bootstrap, concurrent session management, and JUnit 5 concurrency tests.</p>
-<p align="center"><strong>Stack:</strong> Java 21 · JavaFX · Maven · TLS/TCP · Concurrency · JUnit 5</p>
+Vehicle fleet management system with role-aware driver and staff workflows.
+
+**Key contributions**
+
+- Developed Spring Boot driver and staff APIs, designed the UML ER data model, implemented RBAC, and built the responsive dark-mode interface.
+
+**Technology stack:** Spring Boot · Next.js · Tailwind CSS · AWS Elastic Beanstalk
 
 ---
 
-<h3 align="center">AgriConnect · In Progress</h3>
+### NetConnect | [Repository](https://github.com/kavishanthn16-svg/netconnect)
 
-<p align="center"><a href="https://github.com/pirathee587/Farm2Route">View repository →</a></p>
+LAN communication system developed as part of a five-member team.
 
-<p align="center">Agency, fleet, and smart assignment platform under active development.</p>
+**Key contributions**
 
-<div align="center">
+- Built the shared JavaFX client-server foundation, JSON control protocol, TLS/TCP bootstrap, concurrent session management, and JUnit 5 concurrency tests.
+
+**Technology stack:** Java 21 · JavaFX · Maven · TLS/TCP · Concurrency · JUnit 5
+
+---
+
+### AgriConnect · In Progress | [Repository](https://github.com/pirathee587/Farm2Route)
+
+Agency, fleet, and smart assignment platform under active development.
+
+**Currently developing**
 
 - Developing Java 21, Spring Boot, PostgreSQL, and RabbitMQ backend APIs.
 - Building a Flutter Agency Portal with Riverpod, Dio, and GoRouter.
 - Developing assignment validation around availability, licence, capacity, KYC, and concurrency.
 
-</div>
-
-<p align="center"><strong>Stack:</strong> Java 21 · Spring Boot · PostgreSQL · RabbitMQ · Flutter · Riverpod · Dio · GoRouter</p>
+**Technology stack:** Java 21 · Spring Boot · PostgreSQL · RabbitMQ · Flutter · Riverpod · Dio · GoRouter
 
 <details>
   <summary><strong>More implementation detail</strong></summary>
@@ -145,40 +143,39 @@
 
 </details>
 
-<h2 align="center">Education</h2>
+## Education
 
-<div align="center">
-  <strong>University of Moratuwa</strong><br />
-  BSc (Hons) in Information Technology · 2024–2028 (Expected)<br />
-  GPA: <strong>3.34 / 4.00</strong>
-</div>
+**University of Moratuwa**<br />
+BSc (Hons) in Information Technology · 2024–2028 (Expected)<br />
+GPA: **3.34 / 4.00**
 
-<h2 align="center">Certifications</h2>
+## Certifications
 
 <details>
   <summary><strong>View certifications</strong></summary>
 
-  - [AWS Technical Essentials](https://drive.google.com/file/d/1mHBQj8yOUZN2q-7ooAZZRXZgHLeZY5Mu/view?usp=sharing)
-  - [AWS Security Fundamentals](https://drive.google.com/file/d/1oJQVnOeoXbNtobc7_gmn1N2y5aHG4lH4/view?usp=sharing)
-  - [Programming Using JavaScript — HackerRank](https://drive.google.com/file/d/1HloZOgD9y3c0GZ0FLagEoyta8s-20Hk9/view?usp=sharing)
-  - [Web Development Series — UoM Open Learning](https://drive.google.com/file/d/1UQLrSsm_-EnrcQEmCyLUTDlve78SLemj/view?usp=sharing)
-  - [Programming in Python Series — UoM Open Learning](https://drive.google.com/file/d/1Mu9_B7Q5nlZrlD8XeoCmv_tbvguMcqXN/view?usp=sharing)
-  - [C (Programming Language)](https://drive.google.com/file/d/1sOWLlroj0YN4Bg1A7Jkb3IyDiVOiX2VL/view?usp=sharing)
-  - [CSS — HackerRank](https://drive.google.com/file/d/18G0RKJSwALusvvq0LGurf_mUq0n_hM_3/view?usp=sharing)
+- [AWS Technical Essentials](https://drive.google.com/file/d/1mHBQj8yOUZN2q-7ooAZZRXZgHLeZY5Mu/view?usp=sharing)
+- [AWS Security Fundamentals](https://drive.google.com/file/d/1oJQVnOeoXbNtobc7_gmn1N2y5aHG4lH4/view?usp=sharing)
+- [Programming Using JavaScript — HackerRank](https://drive.google.com/file/d/1HloZOgD9y3c0GZ0FLagEoyta8s-20Hk9/view?usp=sharing)
+- [Web Development Series — UoM Open Learning](https://drive.google.com/file/d/1UQLrSsm_-EnrcQEmCyLUTDlve78SLemj/view?usp=sharing)
+- [Programming in Python Series — UoM Open Learning](https://drive.google.com/file/d/1Mu9_B7Q5nlZrlD8XeoCmv_tbvguMcqXN/view?usp=sharing)
+- [C (Programming Language)](https://drive.google.com/file/d/1sOWLlroj0YN4Bg1A7Jkb3IyDiVOiX2VL/view?usp=sharing)
+- [CSS — HackerRank](https://drive.google.com/file/d/18G0RKJSwALusvvq0LGurf_mUq0n_hM_3/view?usp=sharing)
 
 </details>
 
-<h2 align="center">Activities & Languages</h2>
+## Activities & Languages
 
-<div align="center">
+**Activities**
 
-**Activities:** B2B Team Member, AIESEC Colombo South (2025) · Photography Pillar Member, MoraSpirit Organization (2024–2025) · Member, Students' Union, University of Moratuwa (2024) · Microcontroller-Based Project Development, first-year hardware/IoT project (2025)
+- B2B Team Member, AIESEC Colombo South (2025)
+- Photography Pillar Member, MoraSpirit Organization (2024–2025)
+- Member, Students' Union, University of Moratuwa (2024)
+- Microcontroller-Based Project Development, first-year hardware/IoT project (2025)
 
 **Languages:** Tamil (Native) · English (Fluent) · Sinhala (Fluent)
 
-</div>
-
-<h2 align="center">Connect</h2>
+## Connect
 
 <p align="center">
   <a href="https://github.com/kavishanthn16-svg"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
